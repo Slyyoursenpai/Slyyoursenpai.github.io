@@ -134,7 +134,7 @@ const DATA = {
 
     {
       title:     "Odyssey - Silver, Jewelry & Watches E-Commerce Website",
-      sub:       "Freelance E-commerce website project for a luxury jewelry and watch brand, built with React, Drizzle, Tailwind, and PostgreSQL",
+      sub:       "Freelance E-commerce website project for a luxury jewelry and watch brand, built with React, Drizzle, Tailwind, PostgreSQL",
       desc:      "Developed an E-commerce website for a luxury jewelry and watch brand, implementing product catalogy, cart, checkout, email notification, filtering, live search, with Supabase and Vercel deployment. Developed a separate Admin panel CRM for managing the business.",
       tags:      ["Web Development", "React", "TypeScript", "PostgreSQL", "Supabase", "Vercel"],
       link:      "https://odyssey-ay.vercel.app/",
